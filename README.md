@@ -39,4 +39,4 @@ The program outputs:
 Sample input/output files are located in samples/.
 
 ## Included Analysis
-See report.md for full algorithm explanation and complexity analysis.
+See report.docx for full algorithm explanation and complexity analysis.
